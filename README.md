@@ -1,0 +1,2 @@
+# ML-Based-Intrusion-Detection-for-Wireless-Sensor-Networks-WSN-
+A machine learning–based intrusion detection system for Wireless Sensor Networks. Uses preprocessing, feature engineering, and ML classifiers (SVM, Decision Tree, Random Forest) to identify anomalies and attacks in WSN traffic. Evaluates performance using accuracy, recall, and confusion matrices to improve network security and threat detection.
